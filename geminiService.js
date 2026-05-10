@@ -3,7 +3,7 @@
 // Handles all Gemini API calls — text chat and voice (audio) input
 // ─────────────────────────────────────────────────────────────────────────────
 
-const API_KEY = ''; // ← PASTE YOUR GEMINI API KEY HERE
+const API_KEY = 'AIzaSyDMUo6DdDfe9IAs1k6lF7BBYNehd0cDx9g'; // ← PASTE YOUR GEMINI API KEY HERE
 const MODEL   = 'gemini-2.5-flash-preview-09-2025';
 const BASE    = `https://generativelanguage.googleapis.com/v1beta/models/${MODEL}`;
 
